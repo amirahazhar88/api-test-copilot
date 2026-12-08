@@ -1,0 +1,5 @@
+# folder library
+node_modules/
+# API key
+.env
+report.md
