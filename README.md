@@ -1,9 +1,8 @@
 # API Test Copilot
 
-TypeScript QA agent for API testing. Gemini drafts the test cases, I approve them, and plain code runs them and decides pass or fail, so the verdict never depends on the AI.
+A small side project to see how much AI can help with API testing without trusting it blindly. Gemini suggests test cases, I go through them and approve the ones that make sense, and then normal code runs them and checks the results.
 
-- Found real validation defects in the Restful-Booker demo API: 500s on missing fields, invalid values accepted and stored.
-- Approved cases are saved and re-run without AI for repeatable regression.
+I ran it against the Restful-Booker demo API and it found a few real issues: some missing fields cause a 500 error, and bad values like a negative price get saved anyway.
 
 A small QA agent that helps you test APIs, tried here against the [Restful-Booker](https://restful-booker.herokuapp.com) demo API. Gemini proposes test cases, a human approves them, and plain code runs them and decides pass or fail.
 
